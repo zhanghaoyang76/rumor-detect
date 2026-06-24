@@ -1,0 +1,1 @@
+"""Independent news source collectors."""

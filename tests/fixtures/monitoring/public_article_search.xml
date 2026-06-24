@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <item>
+      <title>人工增雨会破坏大气层并造成长期干旱？</title>
+      <link>https://www.toutiao.com/article/1234567890/</link>
+      <description>网传人工增雨会导致严重后果，文章称千万不要相信专家。</description>
+      <pubDate>Mon, 22 Jun 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>本周天气预报</title>
+      <link>https://example.com/weather</link>
+      <description>普通天气信息</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,34 @@
+# IDE/editor settings
+.idea/
+.vscode/
+
+# Python caches and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Logs, temporary files, and local verification output
+*.log
+*.tmp
+*.txt
+!requirements.txt
+!saved_tokenizer/vocab.txt
+temp_frames/
+temp_uploads/
+downloads/
+
+# Frontend dependencies and generated builds
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+
+# Model weights and downloaded model caches
+bert_cache/
+best_model.h5
+*.h5
+*.safetensors
+
+# OS files
+.DS_Store
+Thumbs.db
